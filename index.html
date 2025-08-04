@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fahad Abro | Graphic Designer & Social Media Manager</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap" rel="stylesheet" />
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f5f5f5;
+      color: #333;
+      transition: background-color 0.3s, color 0.3s;
+    }
+    header {
+      background-color: #4f46e5;
+      color: white;
+      text-align: center;
+      padding: 40px 20px;
+      transition: background-color 0.3s;
+    }
+    header img {
+      border-radius: 50%;
+      width: 150px;
+      height: 150px;
+      object-fit: cover;
+      border: 4px solid white;
+      margin-bottom: 15px;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5em;
+    }
+    header p {
+      font-size: 1.2em;
+    }
+    nav {
+      background-color: #333;
+      text-align: center;
+      transition: background-color 0.3s;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      padding: 12px 20px;
+      display: inline-block;
+      transition: background-color 0.3s;
+    }
+    nav a:hover {
+      background-color: #4f46e5;
+    }
+    section {
+      max-width: 960px;
+      margin: 20px auto;
+      padding: 40px 20px;
+      background-color: white;
+      border-radius: 8px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+      transition: all 0.3s;
+    }
+    h2 {
+      color: #4f46e5;
+      transition: color 0.3s;
+    }
+    .portfolio-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+      gap: 30px;
+      margin-top: 30px;
+    }
+    .portfolio-item {
+      position: relative;
+      overflow: hidden;
+      border-radius: 8px;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+    }
+    .portfolio-item:hover {
+      transform: translateY(-5px);
+    }
+    .portfolio-item img {
+      width: 100%;
+      height: auto;
+      display: block;
+      border-bottom: 1px solid #eee;
+    }
+    .portfolio-info {
+      padding: 15px;
+      background: white;
+    }
+    .portfolio-info h3 {
+      margin: 0 0 10px;
+      color: #4f46e5;
+    }
+    .portfolio-info p {
+      margin: 5px 0;
+      font-size: 0.9em;
+    }
+    .new-badge {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      background: #4f46e5;
+      color: white;
+      padding: 3px 10px;
+      border-radius: 12px;
+      font-size: 0.7em;
+      font-weight: bold;
+      z-index: 1;
+    }
+    footer {
+      background-color: #333;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      transition: background-color 0.3s;
+    }
+    .contact p {
+      margin: 8px 0;
+    }
+    .btn {
+      display: inline-block;
+      margin-top: 15px;
+      padding: 10px 20px;
+      background-color: #4f46e5;
+      color: white;
+      text-decoration: none;
+      border-radius: 5px;
+      transition: background-color 0.3s;
+    }
+    .theme-toggle {
+      text-align: center;
+      padding: 10px;
+      background: #f5f5f5;
+      transition: background-color 0.3s;
+    }
+    #themeBtn {
+      background: #4f46e5;
+      color: white;
+      border: none;
+      padding: 8px 16px;
+      border-radius: 20px;
+      cursor: pointer;
+      font-family: 'Poppins', sans-serif;
+      transition: background-color 0.3s;
+    }
+
+    /* Dark Theme Styles */
+    body.dark-mode {
+      background-color: #121212;
+      color: #f1f1f1;
+    }
+    body.dark-mode header {
+      background-color: #1a1a2e;
+    }
+    body.dark-mode section {
+      background-color: #1e1e1e;
+      color: #f1f1f1;
+      border: 1px solid #333;
+    }
+    body.dark-mode h2 {
+      color: #818cf8;
+    }
+    body.dark-mode .portfolio-info {
+      background: #252525;
+    }
+    body.dark-mode footer,
+    body.dark-mode nav {
+      background-color: #1a1a1a;
+    }
+    body.dark-mode nav a:hover {
+      background-color: #818cf8;
+    }
+    body.dark-mode .theme-toggle {
+      background: #252525;
+    }
+    body.dark-mode #themeBtn {
+      background: #818cf8;
+    }
+    body.dark-mode .btn {
+      background-color: #818cf8;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <img src="profile.jpg" alt="Fahad Abro">
+  <h1>Fahad Abro</h1>
+  <p>Visual storyteller crafting bold designs & scroll-stopping content to bring brands to life.</p>
+</header>
+
+<nav>
+  <a href="#about">About</a>
+  <a href="#portfolio">Portfolio</a>
+  <a href="#services">Services</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<div class="theme-toggle">
+  <button id="themeBtn">🌙 Night Mode</button>
+</div>
+
+<section id="about">
+  <h2>About Me</h2>
+  <p>With hands-on experience in graphic design and social media management, I specialize in creating eye-catching posters, logos, and banners that instantly attract and engage audiences. As a social media manager, I handle everything from crafting catchy captions and posting reels to engaging with followers and managing accounts end-to-end. What makes me different is my ability to merge creative visuals with smart social strategy, helping brands grow their presence with impactful, audience-focused content.</p>
+</section>
+
+<section id="portfolio">
+  <h2>Portfolio</h2>
+  
+  <div class="portfolio-grid">
+    <!-- Project 1 -->
+    <div class="portfolio-item">
+      <span class="new-badge">New</span>
+      <img src="project1.png" alt="Creative Logo Collection">
+      <div class="portfolio-info">
+        <h3>Creative Brand Logos</h3>
+        <p>Modern logo designs for photography studios, real estate, and energy companies</p>
+        <p><strong>Tools:</strong> Adobe Illustrator, Photoshop</p>
+      </div>
+    </div>
+    
+    <!-- Project 2 -->
+    <div class="portfolio-item">
+      <span class="new-badge">New</span>
+      <img src="project2.png" alt="Minimalist Logo Collection">
+      <div class="portfolio-info">
+        <h3>Minimalist Brand Logos</h3>
+        <p>Clean logo designs for e-commerce and photography businesses</p>
+        <p><strong>Tools:</strong> Adobe Illustrator, Canva</p>
+      </div>
+    </div>
+    
+    <!-- Project 3 -->
+    <div class="portfolio-item">
+      <img src="logos3.png" alt="Logo Collection">
+      <div class="portfolio-info">
+        <h3>Diverse Logo Collection</h3>
+        <p>Custom logos for various industries including tech and home services</p>
+        <p><strong>Tools:</strong> Adobe Illustrator</p>
+      </div>
+    </div>
+    
+    <!-- Banners -->
+    <div class="portfolio-item">
+      <img src="banners.png" alt="Promotional Banners">
+      <div class="portfolio-info">
+        <h3>Promotional Banners</h3>
+        <p>Marketing banners for fashion, food, fitness, and tech campaigns</p>
+        <p><strong>Tools:</strong> Photoshop, Canva</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <h2>Services</h2>
+  <ul>
+    <li>Logo & Brand Identity Design</li>
+    <li>Social Media Management</li>
+    <li>Content Creation (Posts, Reels, Stories)</li>
+    <li>Ad Creative Design</li>
+    <li>Strategy & Analytics</li>
+  </ul>
+  <a href="#contact" class="btn">Get in Touch</a>
+</section>
+
+<section id="contact" class="contact">
+  <h2>Contact Me</h2>
+  <p>Email: <a href="mailto:fahadabro112@gmail.com">fahadabro112@gmail.com</a></p>
+  <p>Instagram: <a href="https://instagram.com/faddy_abro" target="_blank">@faddy_abro</a></p>
+  <p>WhatsApp: <a href="https://wa.me/923156192666" target="_blank">0315 6192666</a></p>
+  <p>LinkedIn: <a href="https://www.linkedin.com/in/fahad-abro" target="_blank">linkedin.com/in/fahad-abro</a></p>
+</section>
+
+<footer>
+  <p>&copy; 2025 Fahad Abro. All rights reserved.</p>
+</footer>
+
+<script>
+  const themeBtn = document.getElementById('themeBtn');
+  const body = document.body;
+  
+  // Check for saved theme preference
+  const currentTheme = localStorage.getItem('theme');
+  if (currentTheme) {
+    body.classList.add(currentTheme);
+    updateButtonText();
+  }
+  
+  // Check system preference
+  if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches && !currentTheme) {
+    body.classList.add('dark-mode');
+    updateButtonText();
+  }
+  
+  // Toggle theme
+  themeBtn.addEventListener('click', () => {
+    body.classList.toggle('dark-mode');
+    
+    // Save preference
+    if (body.classList.contains('dark-mode')) {
+      localStorage.setItem('theme', 'dark-mode');
+    } else {
+      localStorage.removeItem('theme');
+    }
+    
+    updateButtonText();
+  });
+  
+  function updateButtonText() {
+    if (body.classList.contains('dark-mode')) {
+      themeBtn.innerHTML = '☀️ Light Mode';
+    } else {
+      themeBtn.innerHTML = '🌙 Night Mode';
+    }
+  }
+  
+  // Watch for system theme changes
+  window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', e => {
+    if (!localStorage.getItem('theme')) {
+      if (e.matches) {
+        body.classList.add('dark-mode');
+      } else {
+        body.classList.remove('dark-mode');
+      }
+      updateButtonText();
+    }
+  });
+</script>
+
+</body>
+</html>
